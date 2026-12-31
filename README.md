@@ -19,15 +19,38 @@
   <li>⚡ Actively practicing DSA and problem solving on LeetCode</li>
   <li>♟️ Regional-level chess player</li>
   <li>🤝 Open to learning, collaboration, and internship opportunities</li>
-</ul><h2>🧰 Tech Stack</h2>
-<div align="center">
-  <h3>Programming Languages</h3>
-  <img src="https://skillicons.dev/icons?i=python,java,mysql" alt="Python, Java, MySQL">
-  <h3>Web Development</h3>
-  <img src="https://skillicons.dev/icons?i=html,css,flask" alt="HTML, CSS, Flask">
-  <h3>Libraries & Tools</h3>
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,git,github,vscode" alt="NumPy, Pandas, Git, GitHub, VS Code">
-</div><h2>🎯 Areas of Interest</h2>
+</ul><h2>🧰 Tech Stack</h2><div align="center"><table>
+  <tr>
+    <th colspan="3">Programming Languages</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"><br><strong>Python</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=java" height="48" alt="Java"><br><strong>Java</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" height="48" alt="SQL"><br><strong>SQL</strong></td>
+  </tr>
+  <tr>
+    <th colspan="3">Web Development</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML5"><br><strong>HTML5</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS3"><br><strong>CSS3</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=flask" height="48" alt="Flask"><br><strong>Flask</strong></td>
+  </tr>
+  <tr>
+    <th colspan="3">Libraries, Database & Tools</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=numpy" height="48" alt="NumPy"><br><strong>NumPy</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=pandas" height="48" alt="Pandas"><br><strong>Pandas</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL"><br><strong>MySQL</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=matplotlib" height="48" alt="Matplotlib"><br><strong>Matplotlib</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"><br><strong>Git</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"><br><strong>GitHub</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VS Code"><br><strong>VS Code</strong></td>
+  </tr>
+</table></div><h2>🎯 Areas of Interest</h2>
 <table>
   <tr>
     <td><strong>🤖 Artificial Intelligence</strong></td>
@@ -40,7 +63,20 @@
     <td>Building practical web applications</td>
   </tr>
 </table>
-<p><strong>Core Foundations:</strong> OOP · DBMS · Data Structures & Algorithms · Problem Solving</p><h2>🚀 Projects</h2><h3>🏫 School Monitoring Website</h3>
+<p><strong>Core Foundations:</strong> OOP · DBMS · Data Structures & Algorithms · Problem Solving</p><h2>📊 Data Analytics Skills</h2><div align="center">
+  <table>
+    <tr>
+      <td align="center">🧹<br><strong>Data Cleaning</strong></td>
+      <td align="center">📈<br><strong>Data Visualization</strong></td>
+      <td align="center">🔎<br><strong>Exploratory Data Analysis (EDA)</strong></td>
+    </tr>
+    <tr>
+      <td align="center">🐍<br><strong>Python for Analytics</strong></td>
+      <td align="center">🐼<br><strong>Pandas & NumPy</strong></td>
+      <td align="center">🗄️<br><strong>SQL</strong></td>
+    </tr>
+  </table>
+</div><h2>🚀 Projects</h2><h3>🏫 School Monitoring Website</h3>
 <p>A responsive web platform for organizing and presenting student and school-related information.</p>
 <ul>
   <li>Created sections for student records, attendance, announcements, and academic information.</li>
